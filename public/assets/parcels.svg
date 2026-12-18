@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="170" viewBox="0 0 440 170" fill="none">
+  <defs>
+    <pattern id="grid" width="84" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 0 84 40M0 40 84 0" stroke="#319672" stroke-width=".75" opacity=".17"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".4" stop-color="white"/>
+    </linearGradient>
+    <mask id="gradient"><rect width="440" height="170" fill="url(#fade)"/></mask>
+    <linearGradient id="top" x2="0" y2="1">
+      <stop stop-color="#FFEDC9"/><stop offset="1" stop-color="#FFDB9D"/>
+    </linearGradient>
+    <linearGradient id="side" x2=".85" y2="1">
+      <stop stop-color="#E5A055"/><stop offset="1" stop-color="#C48039"/>
+    </linearGradient>
+    <linearGradient id="front" x2="1" y2=".9">
+      <stop stop-color="#FFD491"/><stop offset="1" stop-color="#EDAB5C"/>
+    </linearGradient>
+    <linearGradient id="teal" x2=".3" y2="1">
+      <stop stop-color="#78D9B1"/><stop offset="1" stop-color="#25AD80"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-50%" width="200%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <g id="label" transform="translate(-51 51) skewY(23.63)">
+      <rect width="29" height="23" rx="1.75" fill="#FFFDF2"/>
+      <path stroke="#57695D" stroke-width="1.4" d="M4 5h13M4 8h8"/>
+      <path stroke="#2C453C" d="M4 12v7m3-7v7m5-7v7m6-7v7m2-7v7m5-7v7"/>
+      <path stroke="#2C453C" stroke-width="2" d="M9 12v7m6-7v7m8-7v7"/>
+    </g>
+    <g id="up" transform="translate(40 78) skewY(-23.63)" stroke="#845627" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <path d="M0 12h15M4 8V0L1 3m3-3 3 3m4 5V0L8 3m3-3 3 3"/>
+    </g>
+    <g id="carton">
+      <path d="M-64 28 0 0l64 28v64L0 120l-64-28z" fill="url(#side)"/>
+      <path d="M-64 28 0 56v64l-64-28z" fill="url(#front)"/>
+      <path d="M-64 28 0 0l64 28L0 56z" fill="url(#top)"/>
+      <path d="M-63 28 0 56l63-28M0 57v62" stroke="#fff2c2" opacity=".65"/>
+      <path d="m-40 17.5 16-7 64 28-16 7z" fill="#169970"/>
+      <path d="m24 45.5 16-7v22l-3-1-3 3-3-1-3 3-4-1z" fill="#08755B"/>
+      <path d="M-32 14 32 42" stroke="#00674A" opacity=".42"/>
+      <use xlink:href="#label"/>
+      <use xlink:href="#up"/>
+      <path d="m-64 90 64 28 64-28" stroke="#814511" opacity=".16"/>
+    </g>
+    <g id="spark">
+      <path d="M0-8C1-2 2-1 8 0 2 1 1 2 0 8-1 2-2 1-8 0-2-1-1-2 0-8" fill="#21A379"/>
+    </g>
+  </defs>
+  <rect width="440" height="170" fill="url(#grid)" mask="url(#gradient)"/>
+  <path d="M56 80c42 2 77 23 48 42-22 14-61-4-26-26 49-31 78-50 142-40M325 128l120-55" stroke="#53B692" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <g fill="#207453" opacity=".22" filter="url(#blur)">
+    <path d="m130 96 101-33 140 60-68 28-63-20-77 30-72-23z"/>
+  </g>
+  <use xlink:href="#carton" transform="translate(238 10) scale(1.02)"/>
+  <path fill="#985D28" opacity=".25" d="m173 91 32-12 21 32-19 9-34-15z"/>
+  <use xlink:href="#carton" transform="translate(156 65) scale(.76)"/>
+  <g transform="translate(308 81) scale(.61)">
+    <path d="M-64 28 0 0l64 28v64L0 120l-64-28z" fill="#118364"/>
+    <path d="M-64 28 0 56v64l-64-28z" fill="url(#teal)"/>
+    <path d="M-64 28 0 0l64 28L0 56z" fill="#95EAC5"/>
+    <path d="m-40 17.5 16-7 64 28-16 7z" fill="#E3FFCF"/>
+    <path d="m24 45.5 16-7v26l-16 7z" fill="#B4E19F"/>
+    <use xlink:href="#label"/>
+  </g>
+  <use xlink:href="#spark" transform="translate(133 44)"/>
+  <use xlink:href="#spark" transform="translate(333 51) scale(1.2)"/>
+  <use xlink:href="#spark" transform="translate(347 39) scale(.62)"/>
+  <use xlink:href="#spark" transform="translate(246 147) scale(.6)"/>
+</svg>
