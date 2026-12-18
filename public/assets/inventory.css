@@ -440,7 +440,8 @@ form { margin-top: 19px; }
     .metrics > div:nth-child(2) { border: 0; padding: 0; }
     .metrics .value { grid-column: 1 / -1; padding-right: 115px; }
     .large-numbers .metrics .value { padding-right: 0; }
-    .metrics .value dd { font-size: 29px; line-height: 34px; }
+    .metrics .value dd { font-size: clamp(24px, 7vw, 29px); line-height: 34px; }
+    .large-numbers .metrics .value dd { font-size: clamp(18px, 6.7vw, 29px); }
     .metrics dd { font-size: 22px; margin-top: 3px; line-height: 23px; letter-spacing: -.7px; }
     .entry { padding: 18px; }
     .table-heading { padding: 15px 18px; }
